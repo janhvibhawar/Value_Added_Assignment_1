@@ -1,3 +1,4 @@
+/* default styling */
 * {
     margin: 0;
     padding: 0;
@@ -9,6 +10,7 @@ body {
     background-color: white;
 }
 
+/* navbar */
 header {
     display: flex;
     justify-content: space-between;
@@ -49,6 +51,8 @@ header {
     padding: 14px 25px;
     border-radius: 10px;
 }
+
+/* main content section */
 
 .intro {
     display: flex;
@@ -101,6 +105,8 @@ header {
 .intro-image img {
     width: 100%;
 }
+
+/* feature section */
 
 .features {
     display: flex;
